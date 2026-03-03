@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultar CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="correios_logo.png" alt="logo correios">
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#consultacep">Consultar CEP</a></li>
+                <li><a href="#sobrenos">Sobre Nós</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1 class="title">Consulte CEPs de todo Brasil</h1>
+            <h3>Funcionalidade nova do app dos Correios!</h3>
+        </div>
+    </section>
+    <div class="container">
+        <p>Informe um CEP válido <strong>(somente com os números)</strong>:</p>
+        <input type="text" class="cep" id="campoCEP" placeholder="00000000">
+        <button id="btn" onclick="consultarCEP()" class="btn-query">Consultar</button>
+        <p id="textoResultado">O resultado irá aparecer aqui!</p>
+    </div>
+    <section id="sobrenos">
+        <div class="container">
+            <h3>Somos uma empresa de mais 360 anos de história, focada em velocidade e entrega pontual em sua casa.</h3>
+            <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlCMwi8kIn0IizIcmTCvfwOr0cZgauOEatBQ&s" alt="imagem antiga correios">
+        </div>
+    </section>
+    <section id="contato">
+        <div class="container">
+            <h3>Fale Conosco:</h3>
+            <p><strong>Email:</strong>correios@correios.gov.br</p>
+            <p><strong>Whatsapp:</strong>(11)0800-7007</p>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Correios Brasil. Todos os direitos reservados 2026.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
